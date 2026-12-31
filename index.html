@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Surprise for Muskan ❤️</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle, #650c28, #16000b);
+    color: white;
+    font-family: Georgia, serif;
+    text-align: center;
+    overflow: hidden;
+}
+
+.scene {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card {
+    width: 100%;
+    max-width: 520px;
+    padding: 35px 22px;
+    border: 1px solid #d4af37;
+    border-radius: 25px;
+    background: rgba(30, 0, 12, 0.8);
+    box-shadow: 0 0 35px #a45a35;
+    animation: appear 2s ease;
+    position: relative;
+    z-index: 2;
+}
+
+h1 {
+    color: #f5d78e;
+    font-size: 27px;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    color: #f5c8d4;
+    font-style: italic;
+}
+
+.gift {
+    font-size: 85px;
+    cursor: pointer;
+    display: inline-block;
+    animation: giftPulse 1.5s infinite;
+    margin: 25px;
+}
+
+.gift:hover {
+    transform: scale(1.2);
+}
+
+button {
+    background: linear-gradient(45deg, #d4af37, #ffe6a0);
+    color: #4a0018;
+    border: none;
+    border-radius: 30px;
+    padding: 13px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.hidden {
+    display: none;
+}
+
+.reveal {
+    animation: reveal 2s ease;
+}
+
+.big-title {
+    color: #ffd978;
+    font-size: clamp(30px, 8vw, 43px);
+    text-shadow: 0 0 18px #ffbf47;
+    line-height: 1.3;
+}
+
+.year {
+    color: #fff0b5;
+    font-size: 55px;
+    margin: 10px;
+    text-shadow: 0 0 20px gold;
+}
+
+.wishes {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #ffe4e8;
+}
+
+.signature {
+    color: #ffd978;
+    font-size: 19px;
+    font-style: italic;
+    margin-top: 25px;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    animation: floatUp 7s linear infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.sparkle {
+    position: fixed;
+    top: -20px;
+    animation: fall 6s linear infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes giftPulse {
+    50% { transform: scale(1.15); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: scale(0.7);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="scene">
+
+    <!-- Opening screen -->
+
+    <div class="card" id="opening">
+
+        <h1>A SPECIAL SURPRISE ✨</h1>
+
+        <p class="subtitle">
+            For someone who deserves all the happiness in the world...
+        </p>
+
+        <div class="gift" onclick="openSurprise()">
+            🎁
+        </div>
+
+        <h2 style="color:#f5d78e;">
+            Dear Cutie Muskan ❤️
+        </h2>
+
+        <p>Something beautiful is waiting for you...</p>
+
+        <button onclick="openSurprise()">
+            Open Your Surprise 💝
+        </button>
+
+    </div>
+
+
+    <!-- Surprise screen -->
+
+    <div class="card hidden" id="greeting">
+
+        <div style="font-size:35px;">🌹 ❤️ 🌹</div>
+
+        <h1 class="big-title">
+            HAPPY NEW YEAR
+            <br>
+            CUTIE MUSKANNNN!
+        </h1>
+
+        <div class="year">2027</div>
+
+        <p class="wishes">
+            Dear Muskan,
+
+            <br><br>
+
+            May this beautiful year bring endless
+            smiles to your face and countless
+            reasons to be happy.
+
+            <br><br>
+
+            May all your dreams turn into reality,
+            your hard work bring wonderful success,
+            and every new opportunity take you
+            closer to your goals.
+
+            <br><br>
+
+            May you always be surrounded by
+            peace, good health, genuine happiness
+            and beautiful moments.
+
+            <br><br>
+
+            Keep smiling, keep shining and
+            never stop believing in yourself.
+
+        </p>
+
+        <div style="font-size:30px;">
+            ✨ 💖 🦋 ✨
+        </div>
+
+        <div class="signature">
+            Stay blessed, Cutie Muskan! ❤️
+            <br>
+            Have the most beautiful 2027!
+        </div>
+
+        <br>
+
+        <button onclick="showFinal()">
+            One Last Thing... 💌
+        </button>
+
+    </div>
+
+
+    <!-- Final message -->
+
+    <div class="card hidden" id="final">
+
+        <div style="font-size:55px;">💖</div>
+
+        <h1 style="font-size:30px;">
+            A Little Reminder
+        </h1>
+
+        <p class="wishes">
+            Never underestimate how special
+            you are.
+
+            <br><br>
+
+            The world is waiting to see
+            all the wonderful things
+            you are going to achieve.
+
+            <br><br>
+
+            So here's to new beginnings,
+            beautiful memories and
+            a thousand reasons to smile!
+
+        </p>
+
+        <h2 style="color:#ffd978;">
+            Shine Bright, Muskan! 🌟
+        </h2>
+
+        <p class="signature">
+            With lots of warm wishes ❤️
+        </p>
+
+    </div>
+
+</div>
+
+
+<script>
+
+function openSurprise() {
+
+    document.getElementById("opening")
+        .classList.add("hidden");
+
+    document.getElementById("greeting")
+        .classList.remove("hidden");
+
+    document.getElementById("greeting")
+        .classList.add("reveal");
+
+}
+
+function showFinal() {
+
+    document.getElementById("greeting")
+        .classList.add("hidden");
+
+    document.getElementById("final")
+        .classList.remove("hidden");
+
+    document.getElementById("final")
+        .classList.add("reveal");
+
+}
+
+
+// Floating hearts and sparkles
+
+const decorations = ["❤️", "💕", "✨", "🌹", "💖"];
+
+function createDecoration() {
+
+    let item = document.createElement("div");
+
+    let isHeart = Math.random() > 0.5;
+
+    item.className = isHeart ? "heart" : "sparkle";
+
+    item.innerHTML = decorations[
+        Math.floor(Math.random() * decorations.length)
+    ];
+
+    item.style.left = Math.random() * 100 + "vw";
+
+    item.style.animationDuration =
+        (4 + Math.random() * 5) + "s";
+
+    item.style.fontSize =
+        (15 + Math.random() * 20) + "px";
+
+    document.body.appendChild(item);
+
+    setTimeout(() => item.remove(), 9000);
+
+}
+
+setInterval(createDecoration, 400);
+
+</script>
+
+</body>
+</html>
